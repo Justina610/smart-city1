@@ -1,0 +1,17 @@
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #eaf3ff;     /* Light blue background */
+  color: #0a3d62;                /* Main text */
+  line-height: 1.6;
+}
+
+#root {
+  min-height: 100vh;
+}

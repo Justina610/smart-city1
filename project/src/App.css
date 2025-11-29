@@ -1,0 +1,97 @@
+/* Main container */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Cards */
+.card, .panel, .box {
+  background: #ffffff;
+  padding: 1.8rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: left;
+  margin-bottom: 1.5rem;
+  border-left: 6px solid #3498db;
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: #0a3d62;
+  margin-bottom: 1rem;
+}
+
+/* Paragraphs */
+p {
+  color: #5a6a7a;
+}
+
+/* Buttons */
+button, .btn {
+  background-color: #1e6fa3;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+  font-size: 1rem;
+}
+
+button:hover, .btn:hover {
+  background-color: #144b6d;
+  transform: scale(1.03);
+}
+
+/* Danger button */
+.btn-danger {
+  background-color: #e74c3c;
+}
+
+.btn-danger:hover {
+  background-color: #c0392b;
+}
+
+/* Input & Select fields */
+input, textarea, select {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #b5c9db;
+  border-radius: 6px;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 4px rgba(52, 152, 219, 0.4);
+}
+
+/* Page sections */
+.section {
+  background: white;
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  margin-bottom: 2rem;
+}
+
+/* Labels */
+label {
+  color: #0a3d62;
+  font-weight: 600;
+}
+
+/* Info text */
+.text-muted {
+  color: #5a6a7a;
+}
+
+/* List containers */
+.list {
+  margin-top: 1rem;
+}
